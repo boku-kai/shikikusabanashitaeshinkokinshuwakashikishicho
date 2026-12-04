@@ -1,0 +1,53 @@
+{
+ "id": "w287",
+ "repo": "shikikusabanashitaeshinkokinshuwakashikishicho",
+ "repository": "https://github.com/boku-kai/shikikusabanashitaeshinkokinshuwakashikishicho",
+ "title": "四季草花下絵新古今集和歌色紙帖",
+ "writer": "本阿弥光悦",
+ "script": "仮名",
+ "era": "江戸初期",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Flowers_Grasses_Four_Seasons_(Sotatsu_Koetsu).jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Flowers_Grasses_Four_Seasons_%28Sotatsu_Koetsu%29.jpg",
+   "width": 1945,
+   "height": 2145,
+   "license": "Public domain",
+   "artist": "Sotatsu/Koetsu",
+   "credit": "http://sainsbury-institute.org/support-us/e-magazine-issue-12/museums-in-japan/",
+   "description": "Flowers and Grasses of the Four Seasons, paintings by Tawaraya Sotatsu, calligraphy by Hon’ami Koetsu, poetry from Shinkokinwaka-shu; from a twelve-page album; gold, silver and colour on paper",
+   "date": "C17"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w287",
+   "title": "四季草花下絵新古今集和歌色紙帖 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Flowers_Grasses_Four_Seasons_(Sotatsu_Koetsu).jpg",
+   "credit": "Wikimedia Commons 「Flowers Grasses Four Seasons (Sotatsu Koetsu).jpg」 Sotatsu/Koetsu / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w287/images/001.jpg",
+     "thumb": "books/cm-w287/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 1945,
+     "height": 2145,
+     "rect": [
+      10,
+      60,
+      1930,
+      2040
+     ]
+    }
+   ]
+  }
+ ]
+}
